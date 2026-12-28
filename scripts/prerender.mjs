@@ -4,7 +4,7 @@ import { mkdir, readFile, writeFile, rm } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
-const SITE = 'https://skryfon-org.github.io/bonesmith-website'
+const SITE = 'https://bonesmith.skryfonlabs.com'
 const root = resolve(import.meta.dirname, '..')
 const dist = join(root, 'dist')
 const serverDir = join(root, 'dist-server')

@@ -11,5 +11,5 @@ npm run lint
 ```
 
 - Content lives in `src/docs/pages.tsx` (docs), `src/lib/faq.ts`, and `src/pages/`.
-- Site constants (repo, version, URL) are in `src/lib/site.ts`; update `VERSION` when Bonesmith is released.
-- `.github/workflows/pages.yml` deploys to GitHub Pages with `VITE_BASE=/bonesmith-website/`. For a custom domain, drop that variable and update `SITE_URL` in `src/lib/site.ts`, `scripts/prerender.mjs` and `index.html`.
+- Site constants (repo, version, URL) are in `src/lib/site.ts`; update `VERSION`, and add an entry to `src/pages/Changelog.tsx`, for each Bonesmith release.
+- `.github/workflows/pages.yml` deploys to GitHub Pages at the domain in `public/CNAME`. To change the domain, update that file and the URL in `src/lib/site.ts`, `scripts/prerender.mjs` and `index.html`.

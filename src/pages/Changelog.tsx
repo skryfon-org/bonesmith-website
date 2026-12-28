@@ -7,7 +7,20 @@ import { CHANGELOG_DESC } from '../lib/routes'
 type Release = { version: string; date: string; summary: string; changes: { type: 'feat' | 'fix'; text: string }[] }
 
 // Newest first. Mirrors the published GitHub releases.
-const releases: Release[] = []
+const releases: Release[] = [
+  {
+    version: 'v1.0.0',
+    date: '2026-12-28',
+    summary: 'The first stable release: one command creates a React 19 app or component library that already installs, builds, lints and passes its tests.',
+    changes: [
+      { type: 'feat', text: 'Client-side apps, or publishable component libraries with Storybook.' },
+      { type: 'feat', text: 'Vite+ or plain Vite, with React Router or TanStack Router, and Redux Toolkit or Zustand for apps.' },
+      { type: 'feat', text: 'shadcn/ui, MUI or Mantine, with Tailwind CSS, CSS Modules or styled-components.' },
+      { type: 'feat', text: 'npm, pnpm, yarn or bun, with every dependency pinned to an exact version.' },
+      { type: 'feat', text: 'A .kiro/ folder with steering files, agents and MCP servers for the stack you picked.' },
+    ],
+  },
+]
 
 const badge = {
   feat: 'border-accent/40 text-accent',
@@ -28,7 +41,6 @@ export default function Changelog() {
         </p>
       </Reveal>
 
-      {releases.length === 0 && <p className="mt-14 rounded-md border border-dashed border-line p-6 text-sm text-muted">No releases yet. Bonesmith is pre-release; the first tagged version will appear here.</p>}
       <ol className="mt-14 border-l border-line">
         {releases.map((r) => (
           <li key={r.version} className="relative pb-12 pl-8 last:pb-0">

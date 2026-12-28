@@ -12,7 +12,7 @@ export function Hero() {
         <div>
           <Link to="/docs/introduction" className="inline-flex items-center gap-2 rounded-full border border-line px-3 py-1 text-xs text-muted transition hover:text-fg">
             <span className="font-mono text-accent">{VERSION}</span>
-            <span>Pre-release · MIT licensed</span>
+            <span>Open source · MIT licensed</span>
           </Link>
           <h1 className="mt-7 text-[2.6rem] font-semibold leading-[1.05] tracking-tight text-fg sm:text-6xl xl:text-[4.25rem]">
             Your React repo.<br />
