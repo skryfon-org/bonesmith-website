@@ -9,6 +9,15 @@ type Release = { version: string; date: string; summary: string; changes: { type
 // Newest first. Mirrors the published GitHub releases.
 const releases: Release[] = [
   {
+    version: 'v1.0.1',
+    date: '2026-12-28',
+    summary: 'New component libraries now start with a clean git state.',
+    changes: [
+      { type: 'fix', text: 'Storybook\'s .storybook/storybook.lock is part of the first commit. If you created a library with 1.0.0, commit that file yourself.' },
+      { type: 'fix', text: 'With Yarn, the CLI always runs the installed tool, even if your project has a script with the same name.' },
+    ],
+  },
+  {
     version: 'v1.0.0',
     date: '2026-12-28',
     summary: 'The first stable release: one command creates a React 19 app or component library that already installs, builds, lints and passes its tests.',
