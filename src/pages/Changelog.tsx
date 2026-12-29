@@ -9,6 +9,15 @@ type Release = { version: string; date: string; summary: string; changes: { type
 // Newest first. Mirrors the published GitHub releases.
 const releases: Release[] = [
   {
+    version: 'v1.0.2',
+    date: '2026-12-29',
+    summary: 'Bonesmith now works on Windows.',
+    changes: [
+      { type: 'fix', text: '1.0.1 and earlier could crash on Windows with "spawn EINVAL" before creating anything. The CLI is now tested there with npm, pnpm, Yarn and Bun.' },
+      { type: 'fix', text: 'New libraries no longer print a Storybook notice about an unneeded setup file when tests run.' },
+    ],
+  },
+  {
     version: 'v1.0.1',
     date: '2026-12-28',
     summary: 'New component libraries now start with a clean git state.',

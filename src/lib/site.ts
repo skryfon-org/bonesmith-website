@@ -1,4 +1,4 @@
-export const VERSION = 'v1.0.1'
+export const VERSION = 'v1.0.2'
 export const REPO = 'https://github.com/skryfon-org/bonesmith'
 export const NPM = 'https://www.npmjs.com/package/create-bonesmith'
 export const INSTALL_CMD = 'npm create bonesmith@latest my-app'
